@@ -1,0 +1,13 @@
+# SHA256SUMS — FortYours OS 1.93-r17 (2026-11-29 America/Santiago)
+
+8f9f73d0896828d3fce2bf06ff2f3230e5c6db73462ecb3ea4cf186c3f7e19d5  ISOS/fortyours-os-193-amd64-uefi.iso  # 1,235,582,976 B
+73b9971b274d6df0c29150d87db8e6b78934506b7efbb24a3aa669fbdc33f258  ISOS/fortyours-os-193-full-installer.iso  # 503,744,512 B
+abe420d4b46285beb9053228c72f072b8b7ecdac4ae9fe9ea2ab40251735562f  publicacion_fuentes/fortyours-os-1.93-amd64-uefi-source.zip  # 118,102,924 B
+55a90afa2d08446041d058af0f8d5e5dd6446b8ec06380a0bde580404f434e65  publicacion_fuentes/fortyours-os-1.93-bios-x86-source.zip  # 1,381,312 B
+256939ca8622fafaaefbdc5827ff8c2906dac4038a3833cb67ded4948ba13696  prototipo/shell/salida/1.86/r1/ajvalenz-shell-x64.exe  # 2,299,392 B
+5abf4bc281cd4f29c0b85d916dfbee3ccb7a1bc1ce2514b92a4cfa3bf9de7c19  prototipo/shell/salida/1.86/r1/ajvalenz-shell-x86.exe  # 1,880,064 B
+a6fddb8087ece9e931b565a7289ed9e4da593c4d76db2ce16406884e83dd82b9  herramientas/tor/x64/tor/tor.exe  # 10,250,240 B
+0a02ba2df395c1bc4b6b64d81054283c145d91dba6c044b5af849fba743e7f8d  herramientas/tor/x86/tor/tor.exe  # 8,924,672 B
+3bdcc1e8b0bc0ca3c94f7b4b6d1ececf6b21e0ab5e2540fa54df1b0f3ec28b0b  herramientas/tor/torrc  # 344 B
+f4c082786dcf75f97c49c99a9dcb223f7db41ff625359fe3f2bfbd03e6ee0b3d  herramientas/tor/x64/data/geoip  # 9,895,356 B
+609d6c039be905a1b9900df487235d600f62d08ca07612dacbd5c59cea648502  herramientas/tor/x64/data/geoip6  # 16,342,488 B

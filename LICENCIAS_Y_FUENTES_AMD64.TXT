@@ -1,0 +1,21 @@
+FORTYOURS OS 1.93-r17 AMD64 (UEFI PURO) - LICENCIAS, PROCEDENCIA Y FUENTES
+by Sistemas Computacionales AJVALENZ (www.ajvalenz.cl)
+Director: Jose Antonio Perez Valenzuela
+
+1. CODIGO FUENTE Y RELEASES PUBLICAS (sin cuenta requerida):
+   https://github.com/laliguajpv/FortYours-OS/releases
+   Cada Release publica las ISO, sus archivos ZIP de fuentes correspondientes
+   (incluyendo el puente Vista+/UCRT y generar_ucrt_apisets_x64.py) y sus hashes SHA-256.
+
+2. LICENCIAS POR COMPONENTE:
+   - Base ReactOS 0.4.17-amd64-dev: GPLv2 / LGPLv2.1 (ver COPYING en esta ISO)
+     https://reactos.org/intellectual-property-guideline/
+   - Shell FortYours OS y Puente Vista+/UCRT: GPLv2 (AJVALENZ)
+   - Tor 0.4.9.17 (Expert Bundle 16.0.3): BSD de 3 clausulas
+     https://gitlab.torproject.org/tpo/core/tor/-/raw/tor-0.4.9.17/LICENSE
+     Dependencias enlazadas: OpenSSL 3.5.9 (Apache-2.0), Libevent 2.1.13 (BSD-3), Zlib 1.4 (zlib)
+   - Bases GeoIP / GeoIP6: IPFire Location Database bajo CC BY-SA 4.0
+     https://creativecommons.org/licenses/by-sa/4.0/
+
+3. DOCUMENTOS INCLUIDOS EN LA RAIZ DE ESTA ISO:
+   COPYING, SBOM_FORTYOURS_1_93.md, SECURITY.md, ORIGEN_ICONOS_Y_ARTE.md
